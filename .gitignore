@@ -1,0 +1,12 @@
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# SQLite database
+data/
+
+# Logs
+npm-debug.log*

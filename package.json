@@ -1,0 +1,15 @@
+{
+  "name": "my-travel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "My.Travel website and SQLite backend",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
