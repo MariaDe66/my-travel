@@ -41,12 +41,12 @@ Klik **Pilih titik di Google Maps**, lalu klik lokasi tujuan; alamat dan koordin
 
 Jika peta menampilkan **“This page didn't load Google Maps correctly”** atau `InvalidKeyMapError`, Google menolak API key yang diberikan. Pastikan key valid dan berasal dari project yang sama dengan Maps JavaScript API dan Geocoding API yang aktif, billing Google Cloud aktif, serta HTTP referrer untuk alamat aplikasi diizinkan. Pesan detail juga akan ditampilkan di panel pemilih peta.
 
-## Akun contoh
+## Akun bawaan pengembangan
 - Penumpang: 08111111111 / 123
 - Admin: admin / admin
 - Owner: owner / owner
 
-Data aplikasi disimpan di SQLite melalui backend Node.js; browser tidak mengakses file database secara langsung. Server mendengarkan di komputer lokal (`127.0.0.1`) dan tetap menyediakan akun serta data demo seperti frontend saat database masih kosong. Sebelum deployment publik, autentikasi dan otorisasi backend harus ditambahkan: endpoint saat ini menyimpan state aplikasi penuh dan belum membatasi akses berdasarkan peran pengguna.
+Navigasi akun setelah masuk ditampilkan sebagai sidebar. Data aplikasi disimpan di SQLite melalui backend Node.js; browser tidak mengakses file database secara langsung. Server mendengarkan di komputer lokal (`127.0.0.1`) dan membuat akun serta data awal ini hanya saat database masih kosong. Sebelum deployment publik, autentikasi dan otorisasi backend harus ditambahkan: endpoint saat ini menyimpan state aplikasi penuh dan belum membatasi akses berdasarkan peran pengguna.
 
 Pilih kursi menahannya selama 15 menit; kursi dilepas otomatis jika waktu habis atau pesanan tidak diselesaikan. Saat Admin membatalkan jadwal, jadwal tidak dapat dipesan kembali; tiket berstatus Lunas mendapat refund penuh yang dicatat otomatis sebagai menunggu transfer. Admin melakukan transfer di luar aplikasi lalu menandai refund sudah ditransfer pada detail pesanan. Karcis menampilkan QR berisi kode tiket dan dapat diunduh sebagai PNG. Tombol WhatsApp membuka chat ke nomor penjemputan dengan ringkasan tiket dan mengunduh gambar karcis untuk dilampirkan sebelum dikirim; pengiriman otomatis memerlukan integrasi WhatsApp Business API.
 

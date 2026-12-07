@@ -44,7 +44,6 @@ async auth(){const hp=$('#hp').value.trim(),raw=$('#pw').value,pw=await H(raw);
 if(S.tab=='d'){const nama=$('#nm').value.trim();if(!nama||hp.length<5||raw.length<4)return toast('Isi nama, nomor HP atau email, dan kata sandi minimal 4 karakter');if(DB.users.some(u=>u.hp==hp))return toast('Nomor atau email sudah terdaftar');const u={id:Date.now(),nama,hp,pw,role:'p',level:'Biasa',prog:0};DB.users.push(u);if(!await save()){DB.users=DB.users.filter(x=>x.id!=u.id);return}S.u=u}
 else{const u=DB.users.find(u=>u.hp==hp&&u.pw==pw);if(!u)return toast('Nomor atau kata sandi salah');S.u=u}
 nav(S.u.role=='p'?'home':S.u.role=='a'?'adm':'own')},
-demo(){$('#hp').value='08111111111';$('#pw').value='123';$('#pw').focus()},
 route(code){S.b.route=code;const destination=$('#destination');if(destination)destination.value=RT[code].b},
 cari(){const b=S.b;if(!S.u){toast('Masuk atau buat akun untuk melihat jadwal.');document.querySelector('#masuk')?.scrollIntoView({behavior:'smooth'});return}S.b={route:b.route||'BS',date:b.date||TD(),n:Math.min(6,Math.max(1,b.n||1)),anak:b.anak||0,seats:[]};nav('jdw')},
 async pilihJ(t){const b=S.b;if(DB.cancelledSchedules.includes(b.route+b.date+t))return toast('Jadwal ini sudah dibatalkan. Silakan pilih jadwal lain.');b.time=t;b.seats=[];b.holdToken=b.holdToken||newHoldToken();b.holdExpiresAt=0;
