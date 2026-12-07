@@ -54,19 +54,12 @@ if(!seats)return toast('Jumlah kursi sudah sesuai penumpang');
 try{const data=await holdRequest('/api/seat-holds',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({route:b.route,date:b.date,time:b.time,token:b.holdToken,seats})});b.seats=seats;b.holdExpiresAt=data.expiresAt;S.heldSeats=data.seats;R()}
 catch(e){toast(e.message);if(e.status!==409)return;try{const q=new URLSearchParams({route:b.route,date:b.date,time:b.time,token:b.holdToken}),data=await holdRequest('/api/seat-holds?'+q);S.heldSeats=data.seats;R()}catch(refreshError){console.error(refreshError)}}},
 lanjutK(){const b=S.b;b.seats.sort((a,c)=>a-c);b.names=b.seats.map((_,i)=>b.names?.[i]||(i?'':S.u.nama));b.hp=b.hp||(/^\d+$/.test(S.u.hp)?S.u.hp:'');b.berat=b.berat||'';b.kardus=b.kardus||'';b.luar=!!b.luar;nav('data')},
-gps(point='A'){if(!['A','B'].includes(point))return toast('Titik lokasi tidak dikenal.');
+gps(point='A'){if(point!='A')return toast('Titik lokasi tidak didukung.');
 if(!navigator.geolocation)return toast('Lokasi tidak didukung perangkat ini.');
 navigator.geolocation.getCurrentPosition(p=>{const lat=p.coords.latitude,lng=p.coords.longitude,key=point=='A'?'alamatA':'alamatB';
 S.b[`lat${point}`]=lat;S.b[`lng${point}`]=lng;S.b[key]=`Lokasi GPS ${lat.toFixed(6)}, ${lng.toFixed(6)}`;R();
-toast(point=='A'?'Lokasi jemput diperbarui. Buka Google Maps untuk melihat titiknya.':'Lokasi tujuan diperbarui. Buka Google Maps untuk melihat titiknya.')},
+toast('Lokasi jemput diperbarui. Buka Google Maps untuk melihat titiknya.')},
 ()=>toast('Izin lokasi ditolak. Isi alamat secara manual.'),{enableHighAccuracy:true,timeout:10000,maximumAge:0})},
-async mapDestination(){const panel=$('#destination-map-picker');if(!panel)return toast('Panel pemilih lokasi tidak ditemukan.');
-panel.hidden=false;$('#destination-map-status').textContent='Klik titik tujuan pada peta. Alamatnya akan terisi otomatis.';$('#destination-map-status').classList.remove('map-error');
-try{await GoogleMapPicker.open('destination-map',{lat:S.b.latB,lng:S.b.lngB,address:S.b.alamatB,route:S.b.route},point=>{
-S.b.latB=point.lat;S.b.lngB=point.lng;S.b.alamatB=point.address;
-$('#alamatB').value=point.address;updateMapLink();
-$('#destination-map-status').textContent=`Lokasi dipilih: ${point.address}`;
-})}catch(error){console.error(error);panel.hidden=false;$('#destination-map-status').textContent=error.message||'Peta tujuan gagal dibuka.';$('#destination-map-status').classList.add('map-error');toast(error.message||'Peta tujuan gagal dibuka.')}},
 rincian(){const b=S.b;b.berat=Math.max(0,+b.berat||0);b.kardus=Math.max(0,Math.floor(+b.kardus||0));
 if(!b.holdExpiresAt||Date.now()>=b.holdExpiresAt){b.seats=[];b.holdExpiresAt=0;nav('kursi');return toast('Waktu penahanan kursi habis. Pilih kursi kembali.')}
 if(b.names.some(n=>!n.trim()))return toast('Isi nama semua penumpang');if(!/^(\+62|62|0)8\d{7,12}$/.test((b.hp||'').replace(/[\s-]/g,'')))return toast('Nomor telepon tidak valid, contoh 08123456789');if(!(b.alamatA||'').trim()||!(b.alamatB||'').trim())return toast('Alamat jemput dan alamat tujuan wajib diisi');nav('bayar')},
