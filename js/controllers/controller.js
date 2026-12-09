@@ -1,5 +1,20 @@
 /* CONTROLLER: menerima aksi pengguna, memanggil Model, lalu menampilkan View */
-const cmp=(f,cb)=>{if(!f)return;if(!/^image\/(jpeg|png)$/.test(f.type))return toast('Hanya JPG atau PNG');const im=new Image();im.onload=()=>{const k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.6))};im.src=URL.createObjectURL(f)};
+const cmp=(f,cb)=>{
+if(!f)return;
+if(f.type&&!f.type.startsWith('image/'))return toast('Pilih file gambar untuk bukti pembayaran.');
+const url=URL.createObjectURL(f),im=new Image();
+im.onload=()=>{
+let data;
+try{
+const k=Math.min(1,900/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;
+const ctx=c.getContext('2d');if(!ctx)throw new Error('Canvas tidak tersedia.');
+ctx.drawImage(im,0,0,c.width,c.height);data=c.toDataURL('image/jpeg',.6);
+}catch(error){console.error(error);URL.revokeObjectURL(url);return toast('Foto tidak dapat diproses. Coba pilih JPG atau PNG.')}
+URL.revokeObjectURL(url);cb(data)
+};
+im.onerror=()=>{URL.revokeObjectURL(url);toast('Browser tidak dapat membaca foto ini. Coba pilih JPG atau PNG.')};
+im.src=url
+};
 const newHoldToken=()=>`${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}-${Math.random().toString(36).slice(2)}`;
 const holdRequest=async(url,options)=>{const res=await fetch(url,options),body=await res.text();let data={};
 try{data=body?JSON.parse(body):{}}catch{const e=new Error(res.status==404?'API penahanan kursi tidak ditemukan. Jalankan ulang server dengan npm start.':`Respons server tidak valid (HTTP ${res.status}).`);e.status=res.status;throw e}
@@ -64,7 +79,7 @@ rincian(){const b=S.b;b.berat=Math.max(0,+b.berat||0);b.kardus=Math.max(0,Math.f
 if(!b.holdExpiresAt||Date.now()>=b.holdExpiresAt){b.seats=[];b.holdExpiresAt=0;nav('kursi');return toast('Waktu penahanan kursi habis. Pilih kursi kembali.')}
 if(b.names.some(n=>!n.trim()))return toast('Isi nama semua penumpang');if(!/^(\+62|62|0)8\d{7,12}$/.test((b.hp||'').replace(/[\s-]/g,'')))return toast('Nomor telepon tidak valid, contoh 08123456789');if(!(b.alamatA||'').trim()||!(b.alamatB||'').trim())return toast('Alamat jemput dan alamat tujuan wajib diisi');nav('bayar')},
 file(el){cmp(el.files[0],d=>{S.b.bukti=d;R()})},
-file2(el,id){cmp(el.files[0],d=>{const o=DB.orders.find(x=>x.id==id);o.bukti=d;o.status='Menunggu verifikasi';save();R();toast('Bukti dikirim ulang')})},
+file2(el,id){cmp(el.files[0],async d=>{const o=DB.orders.find(x=>x.id==id),previous={bukti:o.bukti,status:o.status};o.bukti=d;o.status='Menunggu verifikasi';if(!await save()){Object.assign(o,previous);return}R();toast('Bukti dikirim ulang')})},
 async downloadTicket(id){const order=DB.orders.find(x=>x.id==id);if(!order)return toast('Data tiket tidak ditemukan.');
 try{downloadBlob(await ticketPng(order),`karcis-${order.code}.png`);toast('Karcis berhasil diunduh.')}
 catch(error){console.error(error);toast(error.message||'Karcis gagal diunduh.')}},

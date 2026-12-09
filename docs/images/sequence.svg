@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1260" viewBox="0 0 1700 1260">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7890b8"/></marker><marker id="blueArrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#1457d6"/></marker></defs>
+<rect width="100%" height="100%" fill="#f5f8ff"/>
+<text x="850.0" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#0a2a66">Sequence diagram pemesanan</text>
+<text x="850.0" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#50627e">Pertukaran pesan antara penumpang, MVC, server, dan SQLite</text>
+<rect x="53" y="125" width="184" height="58" rx="13" fill="#eef4ff" stroke="#0a2a66" stroke-width="2"/>
+<text x="145" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0a2a66">Penumpang</text>
+<path d="M145 183V1160" stroke="#7890b8" stroke-width="1.7" stroke-dasharray="8 7"/>
+<rect x="333" y="125" width="184" height="58" rx="13" fill="#eef4ff" stroke="#0a2a66" stroke-width="2"/>
+<text x="425" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0a2a66">View</text>
+<path d="M425 183V1160" stroke="#7890b8" stroke-width="1.7" stroke-dasharray="8 7"/>
+<rect x="613" y="125" width="184" height="58" rx="13" fill="#eef4ff" stroke="#0a2a66" stroke-width="2"/>
+<text x="705" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0a2a66">Controller</text>
+<path d="M705 183V1160" stroke="#7890b8" stroke-width="1.7" stroke-dasharray="8 7"/>
+<rect x="893" y="125" width="184" height="58" rx="13" fill="#eef4ff" stroke="#0a2a66" stroke-width="2"/>
+<text x="985" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0a2a66">Model</text>
+<path d="M985 183V1160" stroke="#7890b8" stroke-width="1.7" stroke-dasharray="8 7"/>
+<rect x="1173" y="125" width="184" height="58" rx="13" fill="#eef4ff" stroke="#0a2a66" stroke-width="2"/>
+<text x="1265" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0a2a66">Server</text>
+<path d="M1265 183V1160" stroke="#7890b8" stroke-width="1.7" stroke-dasharray="8 7"/>
+<rect x="1453" y="125" width="184" height="58" rx="13" fill="#eef4ff" stroke="#0a2a66" stroke-width="2"/>
+<text x="1545" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0a2a66">SQLite</text>
+<path d="M1545 183V1160" stroke="#7890b8" stroke-width="1.7" stroke-dasharray="8 7"/>
+<path d="M153 220H417" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="180.0" y="202" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="214.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Cari jadwal</text>
+<path d="M433 244H697" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="226" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="238.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">C.cari()</text>
+<path d="M713 268H977" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="740.0" y="250" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="845.0" y="262.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Baca state dan parameter</text>
+<path d="M977 292H713" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="740.0" y="274" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="845.0" y="286.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Data pencarian</text>
+<path d="M697 316H433" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="298" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="310.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Tampilkan jadwal (R())</text>
+<path d="M417 340H153" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="180.0" y="322" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="334.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Daftar jadwal</text>
+<path d="M153 364H417" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="180.0" y="346" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="358.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Pilih jadwal</text>
+<path d="M433 388H697" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="370" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="382.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">C.pilihJ(waktu)</text>
+<path d="M713 412H1257" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="880.0" y="394" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="985.0" y="406.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">GET /api/seat-holds</text>
+<path d="M1273 436H1537" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="1300.0" y="418" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="1405.0" y="430.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Baca kursi terpesan</text>
+<path d="M1537 460H1273" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="1300.0" y="442" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="1405.0" y="454.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Kursi terpakai</text>
+<path d="M1257 484H713" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="880.0" y="466" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="985.0" y="478.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Kursi tersedia/terpakai</text>
+<path d="M697 508H433" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="490" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="502.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Tampilkan kursi</text>
+<path d="M417 532H153" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="180.0" y="514" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="526.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Pilih kursi</text>
+<path d="M153 556H417" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="180.0" y="538" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="550.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Pilih nomor kursi</text>
+<path d="M433 580H697" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="562" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="574.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">C.seat(nomor)</text>
+<path d="M713 604H1257" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="880.0" y="586" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="985.0" y="598.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">POST /api/seat-holds</text>
+<path d="M1265 628h45v17h-38" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<text x="1335" y="642.0" text-anchor="start" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#12233f">Periksa dan tahan 15 menit</text>
+<path d="M1257 652H713" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="880.0" y="634" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="985.0" y="646.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Hasil penahanan</text>
+<path d="M697 676H433" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="658" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="670.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Perbarui kursi</text>
+<path d="M153 700H417" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="180.0" y="682" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="694.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Isi data dan minta rincian</text>
+<path d="M433 724H697" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="706" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="718.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">C.rincian()</text>
+<path d="M697 748H433" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="730" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="742.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Buka halaman pembayaran</text>
+<path d="M433 772H977" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="600.0" y="754" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="705.0" y="766.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">calc(booking)</text>
+<path d="M977 796H433" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="600.0" y="778" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="705.0" y="790.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Rincian dan total tarif</text>
+<path d="M417 820H153" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="180.0" y="802" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="814.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Tampilkan total dan metode bayar</text>
+<path d="M153 844H417" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="180.0" y="826" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="838.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Kirim pembayaran</text>
+<path d="M433 868H697" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="850" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="862.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">C.kirim()</text>
+<path d="M713 892H977" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="740.0" y="874" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="845.0" y="886.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">mkOrder(...)</text>
+<path d="M977 916H713" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="740.0" y="898" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="845.0" y="910.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Pesanan baru</text>
+<path d="M713 940H977" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="740.0" y="922" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="845.0" y="934.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">save(holdToken)</text>
+<path d="M993 964H1257" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="1020.0" y="946" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="1125.0" y="958.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">PUT /api/state + revision</text>
+<path d="M1265 988h45v17h-38" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<text x="1335" y="1002.0" text-anchor="start" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#12233f">Validasi revisi dan penahanan</text>
+<path d="M1273 1012H1537" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="1300.0" y="994" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="1405.0" y="1006.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Simpan transaksi</text>
+<path d="M1537 1036H1273" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="1300.0" y="1018" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="1405.0" y="1030.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Commit berhasil</text>
+<path d="M1257 1060H993" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="1020.0" y="1042" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="1125.0" y="1054.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Revision baru</text>
+<path d="M977 1084H713" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="740.0" y="1066" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="845.0" y="1078.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Penyimpanan berhasil</text>
+<path d="M697 1108H433" fill="none" stroke="#1457d6" stroke-width="1.8" marker-end="url(#blueArrow)"/>
+<rect x="460.0" y="1090" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="565.0" y="1102.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Buka halaman tiket</text>
+<path d="M417 1132H153" fill="none" stroke="#7890b8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="180.0" y="1114" width="210" height="16" rx="4" fill="#f5f8ff"/>
+<text x="285.0" y="1126.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="500" fill="#12233f">Tiket dan status pembayaran</text>
+<text x="850" y="1197.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#50627e">Pesanan transfer tersimpan sebagai Menunggu verifikasi; pembayaran tunai tersedia untuk anggota Langganan.</text>
+</svg>

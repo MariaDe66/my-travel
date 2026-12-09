@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1500" viewBox="0 0 1800 1500">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#7890b8"/></marker><marker id="blueArrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#1457d6"/></marker></defs>
+<rect width="100%" height="100%" fill="#f5f8ff"/>
+<text x="900.0" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#0a2a66">Class diagram My.Travel</text>
+<text x="900.0" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#50627e">Lapisan MVC di atas; model data dikelompokkan berdasarkan relasi</text>
+<rect x="40" y="115" width="1720" height="245" rx="20" fill="#ffffff" stroke="#bfd7ff" stroke-width="2"/>
+<text x="70" y="145" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#50627e">LAPISAN APLIKASI</text>
+<rect x="40" y="405" width="1720" height="1035" rx="20" fill="#ffffff" stroke="#bfd7ff" stroke-width="2"/>
+<text x="70" y="438" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#50627e">ENTITAS DAN HUBUNGAN DATA</text>
+<rect x="80" y="170" width="300" height="150" rx="14" fill="#eef4ff" stroke="#1457d6" stroke-width="2"/>
+<path d="M80 212H380" stroke="#1457d6" stroke-width="2"/>
+<text x="230.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">View</text>
+<text x="230.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">V: halaman</text>
+<text x="230.0" y="261" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">R(): render halaman</text>
+<text x="230.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">nav(): navigasi</text>
+<rect x="415" y="170" width="300" height="150" rx="14" fill="#eef4ff" stroke="#1457d6" stroke-width="2"/>
+<path d="M415 212H715" stroke="#1457d6" stroke-width="2"/>
+<text x="565.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Controller</text>
+<text x="565.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">C: aksi pengguna</text>
+<text x="565.0" y="261" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">auth(), cari(), seat()</text>
+<text x="565.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">kirim(), ajukan()</text>
+<rect x="750" y="170" width="300" height="150" rx="14" fill="#eef4ff" stroke="#1457d6" stroke-width="2"/>
+<path d="M750 212H1050" stroke="#1457d6" stroke-width="2"/>
+<text x="900.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Model</text>
+<text x="900.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">DB dan S: state</text>
+<text x="900.0" y="261" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">calc(): hitung tarif</text>
+<text x="900.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">save(): simpan state</text>
+<rect x="1085" y="170" width="300" height="150" rx="14" fill="#eef4ff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1085 212H1385" stroke="#1457d6" stroke-width="2"/>
+<text x="1235.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Server</text>
+<text x="1235.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">HTTP API</text>
+<text x="1235.0" y="261" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">state dan penahanan kursi</text>
+<text x="1235.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">QR tiket</text>
+<rect x="1420" y="170" width="300" height="150" rx="14" fill="#eef4ff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1420 212H1720" stroke="#1457d6" stroke-width="2"/>
+<text x="1570.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">SQLite</text>
+<text x="1570.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">users, schedules</text>
+<text x="1570.0" y="261" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">bookings, payments</text>
+<text x="1570.0" y="284" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">tariffs, fuel_expenses</text>
+<path d="M380 245H415" fill="none" stroke="#1457d6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M715 245H750" fill="none" stroke="#1457d6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1050 245H1085" fill="none" stroke="#1457d6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1385 245H1420" fill="none" stroke="#1457d6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="60" y="475" width="1160" height="920" rx="18" fill="#f7faff" stroke="#bfd7ff" stroke-width="2"/>
+<text x="90" y="510" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#50627e">RUTE, ARMADA, DAN TARIF</text>
+<rect x="1240" y="475" width="500" height="920" rx="18" fill="#f7faff" stroke="#bfd7ff" stroke-width="2"/>
+<text x="1270" y="510" text-anchor="start" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#50627e">AKUN DAN PEMESANAN</text>
+<path d="M1490 660V800" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M620 660V800" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M840 595H810V780H700V800" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1000 660V800" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M780 870H810V980H1260V875H1280" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1490 950V1000" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1370 1000H1610" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1370 1000V1060" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1610 1000V1060" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1370 1200V1280" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1700 880H1725V1350H1720" fill="none" stroke="#7890b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="80" y="530" width="300" height="130" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M80 572H380" stroke="#1457d6" stroke-width="2"/>
+<text x="230.0" y="558" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Tariff</text>
+<text x="230.0" y="610" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">code | amount</text>
+<rect x="460" y="530" width="320" height="130" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M460 572H780" stroke="#1457d6" stroke-width="2"/>
+<text x="620.0" y="558" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Route</text>
+<text x="620.0" y="598" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">code | origin</text>
+<text x="620.0" y="621" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">destination</text>
+<rect x="840" y="530" width="320" height="130" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M840 572H1160" stroke="#1457d6" stroke-width="2"/>
+<text x="1000.0" y="558" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Vehicle</text>
+<text x="1000.0" y="598" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">id | name</text>
+<text x="1000.0" y="621" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">seatCapacity</text>
+<rect x="460" y="800" width="320" height="145" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M460 842H780" stroke="#1457d6" stroke-width="2"/>
+<text x="620.0" y="828" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Schedule</text>
+<text x="620.0" y="868" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">routeCode | travelDate</text>
+<text x="620.0" y="891" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">departureTime | vehicleId</text>
+<rect x="840" y="800" width="320" height="140" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M840 842H1160" stroke="#1457d6" stroke-width="2"/>
+<text x="1000.0" y="828" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">FuelExpense</text>
+<text x="1000.0" y="868" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">expenseDate | vehicleId</text>
+<text x="1000.0" y="891" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">amount</text>
+<rect x="1280" y="530" width="420" height="130" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1280 572H1700" stroke="#1457d6" stroke-width="2"/>
+<text x="1490.0" y="558" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">User</text>
+<text x="1490.0" y="598" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">id | name | phoneOrEmail</text>
+<text x="1490.0" y="621" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">role | memberLevel | progress</text>
+<rect x="1280" y="800" width="420" height="150" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1280 842H1700" stroke="#1457d6" stroke-width="2"/>
+<text x="1490.0" y="828" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Booking</text>
+<text x="1490.0" y="868" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">id | code | status | total</text>
+<text x="1490.0" y="891" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">pickupAddress | dropoffAddress</text>
+<rect x="1260" y="1060" width="220" height="140" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1260 1102H1480" stroke="#1457d6" stroke-width="2"/>
+<text x="1370.0" y="1088" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">BookingSeat</text>
+<text x="1370.0" y="1128" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">bookingId | scheduleId</text>
+<text x="1370.0" y="1151" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">seatNumber | reserved</text>
+<rect x="1500" y="1060" width="220" height="140" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1500 1102H1720" stroke="#1457d6" stroke-width="2"/>
+<text x="1610.0" y="1088" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Payment</text>
+<text x="1610.0" y="1128" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">method | status</text>
+<text x="1610.0" y="1151" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">amount | proofData</text>
+<rect x="1260" y="1280" width="220" height="100" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1260 1322H1480" stroke="#1457d6" stroke-width="2"/>
+<text x="1370.0" y="1308" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">Passenger</text>
+<text x="1370.0" y="1360" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">bookingId | seatNumber | name</text>
+<rect x="1500" y="1280" width="220" height="100" rx="14" fill="#ffffff" stroke="#1457d6" stroke-width="2"/>
+<path d="M1500 1322H1720" stroke="#1457d6" stroke-width="2"/>
+<text x="1610.0" y="1308" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#0a2a66">ChangeRequest</text>
+<text x="1610.0" y="1348" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">requestType | reason</text>
+<text x="1610.0" y="1371" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#12233f">note</text>
+<text x="1490" y="744" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#50627e">1 user : banyak booking</text>
+<text x="680" y="740" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#50627e">1 route : banyak jadwal</text>
+<text x="900" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#50627e">kendaraan pada jadwal</text>
+<text x="1080" y="740" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#50627e">biaya BBM kendaraan</text>
+<text x="1035" y="968" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#50627e">jadwal : banyak booking</text>
+<text x="1370" y="1038" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#50627e">kursi</text>
+<text x="1610" y="1038" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#50627e">pembayaran</text>
+<text x="1450" y="1248" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#50627e">nama penumpang</text>
+<text x="1650" y="1235" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#50627e">perubahan</text>
+<text x="900" y="1420" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#50627e">Tariff adalah data referensi untuk perhitungan Model. BookingSeat mewakili booking_seats; Passenger mewakili booking_passengers.</text>
+</svg>
